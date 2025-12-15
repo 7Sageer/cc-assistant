@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "WeChatMCP": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/seven/Project/RayCastWeChatAI/dist/index.js"
+      ],
+      "env": {}
+    },
+    "notionApi": {
+      "command": "bunx",
+      "args": ["-y", "@notionhq/notion-mcp-server"],
+      "env": {
+        "NOTION_TOKEN": "$NOTION_TOKEN"
+      }
+    },
+    "google-calendar": {
+      "command": "bunx",
+      "args": ["@cocal/google-calendar-mcp"],
+      "env": {
+        "GOOGLE_OAUTH_CREDENTIALS": "/Users/seven/.config/google-calendar-mcp/credentials.json"
+      }
+    }
+  }
+}
